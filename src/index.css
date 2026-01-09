@@ -1,0 +1,30 @@
+body{
+  background-color: rgb(112, 112, 248);
+}
+.bar{
+  position: relative;
+  display:flex;
+  gap: 20px;
+  background-color: rgb(78, 78, 245);
+  padding: 20px;
+  bottom: 30px;
+  font-size: 20px;
+  width:90vw;
+}
+.car{
+  display: flex;
+  gap: 20px;
+}
+.car a{
+  position: relative;
+  justify-items: center;
+  cursor: pointer;
+}
+.car a:hover{
+  position: relative;
+  transition: all ease-in 0.3s;
+  color: white;
+  border-radius: 2px;
+  transform: translateY(4px);
+  padding-left: 4px;
+}
